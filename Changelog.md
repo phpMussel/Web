@@ -105,3 +105,7 @@ __*Why "v3.0.0" instead of "v1.0.0?"*__ Prior to phpMussel v3, the "phpMussel Co
 ### v3.6.1
 
 - [2025.11.21]: Added PHP 8.5 to workflows.
+
+### v3.6.2
+
+- [2026.11.08]: Added PHP 8.6 to workflows.
