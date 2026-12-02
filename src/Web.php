@@ -8,7 +8,7 @@
  * License: GNU/GPLv2
  * @see LICENSE.txt
  *
- * This file: Upload handler (last modified: 2026.05.28).
+ * This file: Upload handler (last modified: 2026.11.28).
  */
 
 namespace phpMussel\Web;
@@ -237,14 +237,7 @@ class Web
 
             /** Protection against upload spoofing (2/2). */
             if (!\is_uploaded_file($FilesData['tmp_name'][$Iterator])) {
-                $this->Scanner->atHit(
-                    '',
-                    $FilesData['size'][$Iterator],
-                    $FilesData['name'][$Iterator],
-                    $this->Loader->L10N->getString('scan_unauthorised_upload'),
-                    -5,
-                    -1
-                );
+                $this->Scanner->atHit('', $FilesData['size'][$Iterator], $FilesData['name'][$Iterator], $this->Loader->L10N->getString('scan_unauthorised_upload'), -5, -1);
                 continue;
             }
 

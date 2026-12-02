@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Portuguese language data (last modified: 2026.09.18).
+# This file: Portuguese language data (last modified: 2026.12.03).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -26,53 +26,69 @@
 
 PrivacyPolicy: "Política de Privacidade"
 config:
- web: "Configuração para o manipulador de carregamentos."
+ web: "Configuração para o tratamento de carregamentos."
  web_custom_footer:
-  pt-BR: "Inserido como HTML no final de todas as páginas "carregar negado". Isso pode ser útil caso você queira incluir um aviso legal, link de contato, informações comerciais, ou similares em todas essas páginas."
-  pt-PT: "Inserido como HTML no final de todas as páginas "carregar negado". Isto pode ser útil no caso de querer incluir um aviso legal, link de contacto, informações comerciais, ou similares em todas estas páginas."
+  pt-BR: "Inserido como HTML na parte inferior de todas as páginas "carregamento negado". Isso pode ser útil caso você queira incluir um aviso legal, link de contato, informações comerciais ou algo semelhante em todas essas páginas."
+  pt-PT: "Inserido como HTML na parte inferior de todas as páginas "carregamento negado". Isto pode ser útil caso queira incluir um aviso legal, link de contacto, informações comerciais ou algo semelhante em todas estas páginas."
  web_custom_header:
-  pt-BR: "Inserido como HTML no início de todas as páginas "carregar negado". Isso pode ser útil caso você queira incluir um logotipo de site, cabeçalho personalizado, scripts, ou similares em todas essas páginas."
-  pt-PT: "Inserido como HTML no início de todas as páginas "carregar negado". Isto pode ser útil no caso de querer incluir um logótipo de site, cabeçalho personalizado, scripts, ou similares em todas estas páginas."
- web_forbid_on_block: "Deve phpMussel enviar 403 cabeçalho com a bloqueado arquivo carregamento mensagem, ou ficar com os habituais 200 OK? False = Não (200); True = Sim (403) [Padrão]."
+  pt-BR: "Inserido como HTML na parte superior de todas as páginas "carregamento negado". Isso pode ser útil caso você queira incluir um logotipo do site, cabeçalho personalizado, scripts ou algo semelhante em todas essas páginas."
+  pt-PT: "Inserido como HTML na parte superior de todas as páginas "carregamento negado". Isto pode ser útil caso queira incluir um logótipo do site, cabeçalho personalizado, scripts ou algo semelhante em todas estas páginas."
+ web_forbid_on_block: "Deve o phpMussel enviar cabeçalhos 403 com a mensagem de bloqueio de carregamento, ou manter os habituais 200 OK? False = Não (200); True = Sim (403) [Padrão]."
  web_ignore_upload_errors:
-  pt-BR: "Essa directiva deve ser geralmente desativada a menos que seja necessário por correta funcionalidade de phpMussel no seu específico sistema. Normalmente, quando desativado, quando phpMussel detecta a presença de elementos dentro a <code>$_FILES</code> array(), ele tentará iniciar uma análise dos arquivos que esses elementos representam, e, se esses elementos estão branco ou vazia, phpMussel irá retornar uma erro mensagem. Esse é um apropriado comportamento por phpMussel. Mas, por alguns CMS, vazios elementos podem ocorrer como resultado do natural comportamento dessas CMS, ou erros podem ser relatado quando não houver alguma, nesse caso, o normal comportamento por phpMussel será interferindo com o normal comportamento dessas CMS. Se tal situação ocorre por você, ativando esta opção irá instruir phpMussel para não tentar iniciar um análise por tais vazios elementos, ignorá-los quando encontrado e para não retornar qualquer relacionado erro mensagens, assim, permitindo a continuação da página carga. False = DESATIVADO; True = ATIVADO."
-  pt-PT: "Esta directiva deve ser geralmente desativada a menos que seja necessário por correta funcionalidade de phpMussel no seu específico sistema. Normalmente, quando desativado, quando phpMussel detecta a presença de elementos dentro a <code>$_FILES</code> array(), ele tentará iniciar uma análise dos arquivos que esses elementos representam, e, se esses elementos estão branco ou vazia, phpMussel irá retornar uma erro mensagem. Esse é um apropriado comportamento por phpMussel. Mas, por alguns CMS, vazios elementos podem ocorrer como resultado do natural comportamento dessas CMS, ou erros podem ser relatado quando não houver alguma, nesse caso, o normal comportamento por phpMussel será interferindo com o normal comportamento dessas CMS. Se tal situação ocorre por você, ativando esta opção irá instruir phpMussel para não tentar iniciar um análise por tais vazios elementos, ignorá-los quando encontrado e para não retornar qualquer relacionado erro mensagens, assim, a permitir de continuação da página carga. False = DESATIVADO; True = ATIVADO."
- web_magnification: "Ampliação de fonte. Padrão = 1."
+  pt-BR: "Essa diretiva geralmente deve ficar desativada, a menos que seja necessária para o funcionamento correto do phpMussel no seu sistema específico. Normalmente, quando está desativada, se o phpMussel detectar a presença de elementos no array <code>$_FILES</code>, ele tentará iniciar uma análise dos arquivos representados por esses elementos e, se esses elementos estiverem em branco ou vazios, o phpMussel retornará uma mensagem de erro. Esse é o comportamento adequado do phpMussel. No entanto, em alguns CMS, elementos vazios em <code>$_FILES</code> podem ocorrer como resultado do comportamento natural desses CMS, ou erros podem ser relatados mesmo quando não há nenhum; nesse caso, o comportamento normal do phpMussel estaria interferindo no comportamento normal desses CMS. Se tal situação ocorrer com você, ativar esta opção instruirá o phpMussel a não tentar iniciar uma análise para esses elementos vazios, a ignorá-los quando encontrados e a não retornar nenhuma mensagem de erro relacionada, permitindo assim a continuação da requisição da página. False = DESATIVADO; True = ATIVADO."
+  pt-PT: "Esta directiva geralmente deve estar desativada, a menos que seja necessária para o funcionamento correto do phpMussel no seu sistema específico. Normalmente, quando está desativada, se o phpMussel detetar a presença de elementos no array <code>$_FILES</code>, ele tentará iniciar uma análise dos ficheiros representados por esses elementos e, se esses elementos estiverem em branco ou vazios, o phpMussel devolverá uma mensagem de erro. Este é o comportamento adequado do phpMussel. No entanto, em alguns CMS, elementos vazios em <code>$_FILES</code> podem ocorrer como resultado do comportamento natural desses CMS, ou erros podem ser comunicados mesmo quando não há nenhum; nesse caso, o comportamento normal do phpMussel estaria a interferir no comportamento normal desses CMS. Se tal situação ocorrer consigo, ativar esta opção instruirá o phpMussel a não tentar iniciar uma análise para esses elementos vazios, a ignorá-los quando encontrados e a não devolver nenhuma mensagem de erro relacionada, permitindo assim a continuação do pedido de página. False = DESATIVADO; True = ATIVADO."
+ web_magnification: "Ampliação da fonte. Padrão = 1."
  web_max_uploads:
-  pt-BR: "O máximo permitido número de arquivos para analisar durante a análise de carregamentos antes de abortar a análise e informando ao usuário eles estão carregando demais muito de uma vez! Oferece proteção contra um teórico ataque pelo qual um atacante tenta DDoS seu sistema ou CMS por meio de sobrecarregando phpMussel a fim de retardar o PHP processo para uma parada. Recomendado: 10. Você pode querer aumentar ou diminuir esse número, dependendo das atributos do seu hardware. Note-se que este número não lev. Em conta ou incluir o conteúdos dos compactados arquivos."
-  pt-PT: "O máximo permitido número de arquivos para analisar durante a análise de carregamentos antes de abortar a análise e informando ao utilizador eles estão carregando demais muito de uma vez! Oferece proteção contra um teórico ataque pelo qual um atacante tenta DDoS o seu sistema ou CMS por meio de sobrecarregando phpMussel a fim de retardar o PHP processo para uma parada. Recomendado: 10. Pode querer aumentar ou diminuir esse número, dependendo das atributos do seu hardware. Note-se que este número não lev. Em conta ou incluir o conteúdos dos compactados arquivos."
+  pt-BR: "Número máximo de arquivos que o phpMussel pode analisar durante a varredura de carregamentos antes de abortar a varredura e informar ao usuário que ele está enviando arquivos demais de uma vez! Oferece proteção contra um ataque teórico no qual um atacante tenta derrubar seu sistema ou CMS com DDoS, sobrecarregando o phpMussel para desacelerar o processo PHP até travá-lo. Recomendado: 10. Você pode aumentar ou diminuir esse número dependendo do desempenho do seu hardware. Observe que esse número não considera nem inclui o conteúdo dos arquivos compactados."
+  pt-PT: "Número máximo de ficheiros que o phpMussel pode analisar durante a verificação de carregamentos antes de abortar a verificação e informar ao utilizador que ele está a enviar demasiados ficheiros de uma só vez! Oferece proteção contra um ataque teórico no qual um atacante tenta fazer DDoS ao seu sistema ou CMS sobrecarregando o phpMussel para abrandar o processo PHP até parar. Recomendado: 10. Pode aumentar ou diminuir este número consoante o desempenho do seu hardware. Note que este número não considera nem inclui o conteúdo dos ficheiros comprimidos."
  web_theme:
   pt-BR: "O tema a ser usado para eventos de bloqueio."
   pt-PT: "O tema a utilizar para eventos de bloqueio."
  web_theme_mode:
-  pt-BR: "O modo para o tema a ser usado para eventos de bloqueio."
-  pt-PT: "O modo para o tema a utilizar para eventos de bloqueio."
- web_unsupported_media_type_header: "Deve phpMussel enviar 415 cabeçalhos quando os carregamentos são bloqueados devido a tipos de arquivos na lista negra? Quando true, esta configuração substitui <code>forbid_on_block</code>. False = Não [Padrão]; True = Sim."
+  pt-BR: "O modo do tema a ser usado para eventos de bloqueio."
+  pt-PT: "O modo do tema a utilizar para eventos de bloqueio."
+ web_unsupported_media_type_header:
+  pt-BR: "O phpMussel deve enviar cabeçalhos 415 quando os carregamentos são bloqueados devido a tipos de arquivo na lista negra? Quando true, esta configuração substitui <code>forbid_on_block</code>. False = Não [Padrão]; True = Sim."
+  pt-PT: "O phpMussel deve enviar cabeçalhos 415 quando os carregamentos são bloqueados devido a tipos de ficheiro na lista negra? Quando true, esta configuração substitui <code>forbid_on_block</code>. False = Não [Padrão]; True = Sim."
  web_uploads_log:
-  pt-BR: "Onde todos os carregamentos bloqueados devem ser registrados. Especifique um arquivo nome, ou deixe branco para desativar."
-  pt-PT: "Onde todos os carregamentos bloqueados devem ser registados. Especifique um arquivo nome, ou deixe branco para desativar."
-denied: "Carregar negado!"
-denied_reason: "Carregamento tentativa foi bloqueado pelos motivos a seguir indicados:"
-notifications_message: |
- <center><p><strong>Olá.</strong></p>
- <p><strong>Este email é para notificá-lo de que os seguintes carregar de arquivos foram bloqueados:</strong></p><p>%s</p>
- <p><strong>Por que isso aconteceu:</strong></p><p>%s</p>
- <p><strong>Quando isso aconteceu:</strong></p><p>%s</p></center>
+  pt-BR: "Onde todos os carregamentos bloqueados devem ser registrados. Especifique um nome de arquivo, ou deixe em branco para desativar."
+  pt-PT: "Onde todos os carregamentos bloqueados devem ser registados. Especifique um nome de ficheiro, ou deixe em branco para desativar."
+denied: "Carregamento negado!"
+denied_reason: "O seu carregamento foi bloqueado pelos motivos abaixo indicados:"
+notifications_message:
+ pt-BR: |
+  <center><p><strong>Olá.</strong></p>
+  <p><strong>Este e-mail serve para notificá-lo de que os seguintes arquivos enviados foram bloqueados:</strong></p><p>%s</p>
+  <p><strong>Por que isso aconteceu:</strong></p><p>%s</p>
+  <p><strong>Quando isso aconteceu:</strong></p><p>%s</p></center>
+ pt-PT: |
+  <center><p><strong>Olá.</strong></p>
+  <p><strong>Este e-mail serve para notificá-lo de que os seguintes ficheiros enviados foram bloqueados:</strong></p><p>%s</p>
+  <p><strong>Por que isso aconteceu:</strong></p><p>%s</p>
+  <p><strong>Quando isso aconteceu:</strong></p><p>%s</p></center>
 notifications_subject: "Notificação de carregamento bloqueado"
-scan_unauthorised_upload: "Não autorizada arquivo manipulação de carregamento detectado!"
-scan_unauthorised_upload_or_misconfig: "Não autorizada arquivo manipulação de carregamento ou mau configuração detectado!"
-upload_error_1: "Arquivo tamanho excede a directiva upload_max_filesize."
-upload_error_2: "Arquivo tamanho excede o formulário especificados arquivo tamanho limite."
+scan_unauthorised_upload:
+ pt-BR: "Manipulação não autorizada de arquivo de carregamento detectada!"
+ pt-PT: "Manipulação não autorizada de ficheiro de carregamento detetada!"
+scan_unauthorised_upload_or_misconfig:
+ pt-BR: "Manipulação não autorizada de arquivo de carregamento ou configuração incorreta detectada!"
+ pt-PT: "Manipulação não autorizada de ficheiro de carregamento ou configuração incorreta detetada!"
+upload_error_1:
+ pt-BR: "Tamanho do arquivo excede a diretiva upload_max_filesize."
+ pt-PT: "Tamanho do ficheiro excede a directiva upload_max_filesize."
+upload_error_2:
+ pt-BR: "Tamanho do arquivo excede o limite especificado pelo formulário."
+ pt-PT: "Tamanho do ficheiro excede o limite especificado pelo formulário."
 upload_error_34:
- pt-BR: "Carregar falha! Contato o hostmaster para ajuda!"
- pt-PT: "Carregar falha! Contacto o hostmaster para ajuda!"
+ pt-BR: "Falha no carregamento! Entre em contato com o hostmaster para obter ajuda!"
+ pt-PT: "Falha no carregamento! Contacte o hostmaster para obter ajuda!"
 upload_error_6:
- pt-BR: "Carregar diretório faltando! Contato o hostmaster para ajuda!"
- pt-PT: "Carregar diretório faltando! Contacto o hostmaster para ajuda!"
+ pt-BR: "Diretório de carregamento ausente! Entre em contato com o hostmaster para obter ajuda!"
+ pt-PT: "Diretório de carregamento ausente! Contacte o hostmaster para obter ajuda!"
 upload_error_7:
- pt-BR: "Disco escrita erro! Contato o hostmaster para ajuda!"
- pt-PT: "Disco escrita erro! Contacto o hostmaster para ajuda!"
+ pt-BR: "Erro de escrita no disco! Entre em contato com o hostmaster para obter ajuda!"
+ pt-PT: "Erro de escrita no disco! Contacte o hostmaster para obter ajuda!"
 upload_error_8:
- pt-BR: "PHP mau configuração detectado! Contato o hostmaster para ajuda!"
- pt-PT: "PHP mau configuração detectado! Contacto o hostmaster para ajuda!"
-upload_limit_exceeded: "Carregar limite excedido"
+ pt-BR: "Configuração incorreta do PHP detectada! Entre em contato com o hostmaster para obter ajuda!"
+ pt-PT: "Configuração incorreta do PHP detetada! Contacte o hostmaster para obter ajuda!"
+upload_limit_exceeded: "Limite de carregamento excedido"
