@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Romanian language data (last modified: 2025.08.08).
+# This file: Romanian language data (last modified: 2026.12.04).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -51,6 +51,6 @@ upload_error_1: "Dimensiunea fișierului depășește directiva upload_max_files
 upload_error_2: "Dimensiunea fișierului depășește limita specificată de formular."
 upload_error_34: "Eroare la încărcare! Vă rugăm să contactați gazda pentru asistență!"
 upload_error_6: "Directorul de încărcare lipsește! Vă rugăm să contactați gazda pentru asistență!"
-upload_error_7: "Eroare de scriere pe disc! Vă rugăm să contactați gazda pentru asistență!"
+upload_error_7: "Eroare la scrierea pe disc! Vă rugăm să contactați gazda pentru asistență!"
 upload_error_8: "S-a detectat o configurare greșită a PHP! Vă rugăm să contactați gazda pentru asistență!"
 upload_limit_exceeded: "Limita de încărcare a fost depășită"

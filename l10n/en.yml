@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: English language data (last modified: 2025.08.08).
+# This file: English language data (last modified: 2026.12.04).
 ##/
 
 PrivacyPolicy: "Privacy Policy"
@@ -45,6 +45,6 @@ upload_error_1: "Filesize exceeds the upload_max_filesize directive."
 upload_error_2: "Filesize exceeds form-specified filesize limit."
 upload_error_34: "Upload failure! Please contact the hostmaster for assistance!"
 upload_error_6: "Upload directory missing! Please contact the hostmaster for assistance!"
-upload_error_7: "Disc-write error! Please contact the hostmaster for assistance!"
+upload_error_7: "Disk-write error! Please contact the hostmaster for assistance!"
 upload_error_8: "PHP misconfiguration detected! Please contact the hostmaster for assistance!"
 upload_limit_exceeded: "Upload limit exceeded"

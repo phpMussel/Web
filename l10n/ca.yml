@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Catalan language data (last modified: 2025.08.08).
+# This file: Catalan language data (last modified: 2026.12.04).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -51,6 +51,6 @@ upload_error_1: "La mida del fitxer supera la directiva upload_max_filesize."
 upload_error_2: "La mida del fitxer supera el límit de mida del fitxer especificat pel formulari."
 upload_error_34: "Error de càrrega! Si us plau, poseu-vos en contacte amb l'hostmaster per obtenir ajuda!"
 upload_error_6: "Falta el directori de càrrega! Si us plau, poseu-vos en contacte amb l'hostmaster per obtenir ajuda!"
-upload_error_7: "Error d'escriptura del disc! Si us plau, poseu-vos en contacte amb l'hostmaster per obtenir ajuda!"
+upload_error_7: "Error d'escriptura al disc! Si us plau, poseu-vos en contacte amb l'hostmaster per obtenir ajuda!"
 upload_error_8: "Detectat una configuració de PHP incorrecta! Si us plau, poseu-vos en contacte amb l'hostmaster per obtenir ajuda!"
 upload_limit_exceeded: "Superat el límit de càrrega"
