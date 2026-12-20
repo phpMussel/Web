@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Portuguese language data (last modified: 2026.12.16).
+# This file: Portuguese language data (last modified: 2026.12.20).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -24,12 +24,12 @@
 # help.
 ##/
 
-PrivacyPolicy: "Política de Privacidade"
+PrivacyPolicy: "Política de privacidade"
 config:
  web: "Configuração para o tratamento de carregamentos."
  web_custom_footer:
   pt-BR: "Inserido como HTML na parte inferior de todas as páginas "carregamento negado". Isso pode ser útil caso você queira incluir um aviso legal, link de contato, informações comerciais ou algo semelhante em todas essas páginas."
-  pt-PT: "Inserido como HTML na parte inferior de todas as páginas "carregamento negado". Isto pode ser útil caso queira incluir um aviso legal, link de contacto, informações comerciais ou algo semelhante em todas estas páginas."
+  pt-PT: "Inserido como HTML na parte inferior de todas as páginas "carregamento negado". Isto pode ser útil caso queira incluir um aviso legal, ligação de contacto, informações comerciais ou algo semelhante em todas estas páginas."
  web_custom_header:
   pt-BR: "Inserido como HTML na parte superior de todas as páginas "carregamento negado". Isso pode ser útil caso você queira incluir um logotipo do site, cabeçalho personalizado, scripts ou algo semelhante em todas essas páginas."
   pt-PT: "Inserido como HTML na parte superior de todas as páginas "carregamento negado". Isto pode ser útil caso queira incluir um logótipo do site, cabeçalho personalizado, scripts ou algo semelhante em todas estas páginas."

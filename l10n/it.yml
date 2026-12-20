@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Italian language data (last modified: 2026.12.16).
+# This file: Italian language data (last modified: 2026.12.17).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -24,7 +24,7 @@
 # help.
 ##/
 
-PrivacyPolicy: "Politica sulla Privacy"
+PrivacyPolicy: "Politica sulla privacy"
 config:
  web: "Configurazione per il gestore di caricamenti."
  web_custom_footer: "Inserito come HTML alla fine di tutte le pagine di "caricamento negato". Questo potrebbe essere utile nel caso in cui desideri includere un avviso legale, un link di contatto, informazioni commerciali, o simili in tutte queste pagine."
