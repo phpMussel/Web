@@ -7,22 +7,22 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: English language data (last modified: 2026.12.26).
+# This file: English language data (last modified: 2026.12.29).
 ##/
 
 PrivacyPolicy: "Privacy Policy"
 config:
  web: "Configuration for the upload handler."
- web_custom_footer: "Inserted as HTML at the very bottom of all "upload denied" pages. This could be useful in case you want to include a legal notice, contact link, business information, or similar at all such pages."
+ web_custom_footer: "Inserted as HTML at the very bottom of all "upload denied" pages. This could be useful if you want to include a legal notice, contact link, business information, or similar at all such pages."
  web_custom_header:
-  en-AU: "Inserted as HTML at the very beginning of all "upload denied" pages. This could be useful in case you want to include a website logo, personalised header, scripts, or similar at all such pages."
-  [en-CA, en-US]: "Inserted as HTML at the very beginning of all "upload denied" pages. This could be useful in case you want to include a website logo, personalized header, scripts, or similar at all such pages."
- web_forbid_on_block: "Should phpMussel send 403 headers with the file upload blocked message, or stick with the usual 200 OK? False = No (200); True = Yes (403) [Default]."
+  en-AU: "Inserted as HTML at the very beginning of all "upload denied" pages. This could be useful if you want to include a website logo, personalised header, scripts, or similar at all such pages."
+  [en-CA, en-US]: "Inserted as HTML at the very beginning of all "upload denied" pages. This could be useful if you want to include a website logo, personalized header, scripts, or similar at all such pages."
+ web_forbid_on_block: "Should phpMussel send 403 headers with the file upload blocked message, or use the usual 200 OK? False = No (200); True = Yes (403) [Default]."
  web_ignore_upload_errors:
   en-AU: "This directive should generally be disabled unless it's required for correct functionality of phpMussel on your specific system. Normally, when disabled, when phpMussel detects the presence of elements in the <code>$_FILES</code> array(), it'll attempt to initiate a scan of the files that those elements represent, and, if those elements are blank or empty, phpMussel will return an error message. This is proper behaviour for phpMussel. However, for some CMS, empty elements in <code>$_FILES</code> can occur as a result of the natural behaviour of those CMS, or errors may be reported when there aren't any, in which case, the normal behaviour for phpMussel will be interfering with the normal behaviour of those CMS. If such a situation occurs for you, enabling this option will instruct phpMussel to not attempt to initiate scans for such empty elements, ignore them when found and to not return any related error messages, thus allowing continuation of the page request. False = OFF; True = ON."
   en-US: "This directive should generally be disabled unless it's required for correct functionality of phpMussel on your specific system. Normally, when disabled, when phpMussel detects the presence of elements in the <code>$_FILES</code> array(), it'll attempt to initiate a scan of the files that those elements represent, and, if those elements are blank or empty, phpMussel will return an error message. This is proper behavior for phpMussel. However, for some CMS, empty elements in <code>$_FILES</code> can occur as a result of the natural behavior of those CMS, or errors may be reported when there aren't any, in which case, the normal behavior for phpMussel will be interfering with the normal behavior of those CMS. If such a situation occurs for you, enabling this option will instruct phpMussel to not attempt to initiate scans for such empty elements, ignore them when found and to not return any related error messages, thus allowing continuation of the page request. False = OFF; True = ON."
  web_magnification: "Font magnification. Default = 1."
- web_max_uploads: "Maximum number of files that phpMussel is allowed to scan when scanning uploads before aborting the scan and informing the user they are uploading too much at once! Provides protection against a theoretical attack whereby an attacker attempts to DDoS your system or CMS by overloading phpMussel to slow down the PHP process to a grinding halt. Recommended: 10. You may wish to raise or lower this number depending on the speed of your hardware. Note that this number doesn't account for nor include the contents of archives."
+ web_max_uploads: "Maximum number of files that phpMussel is allowed to scan when scanning uploads before aborting the scan and informing the user they are uploading too much at once. Provides protection against a theoretical attack whereby an attacker attempts to DDoS your system or CMS by overloading phpMussel so that the PHP process slows to a halt. Recommended: 10. You may wish to raise or lower this number depending on the speed of your hardware. Note that this number doesn't account for nor include the contents of archives."
  web_theme: "The theme to use for block events."
  web_theme_mode: "The mode for the theme to use for block events."
  web_unsupported_media_type_header: "Should phpMussel send 415 headers when uploads are blocked due to blacklisted filetypes? When true, this setting supersedes <code>forbid_on_block</code>. False = No [Default]; True = Yes."
