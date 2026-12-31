@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Bangla language data (last modified: 2026.12.30).
+# This file: Bangla language data (last modified: 2026.12.31).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -35,7 +35,7 @@ config:
  web_max_uploads: "স্ক্যান বাতিল করার আগে phpMussel আপলোড স্ক্যান করার সময় সর্বাধিক কতগুলি ফাইল স্ক্যান করতে পারবে তা নির্ধারণ করে, এবং ব্যবহারকারী একসাথে খুব বেশি আপলোড করছে বলে তাকে জানানো হয়। একটি তাত্ত্বিক হামলার বিরুদ্ধে সুরক্ষা দেয়, যেখানে হামলাকারী phpMussel-কে ওভারলোড করে PHP প্রক্রিয়াকে ধীর করে দিয়ে আপনার সিস্টেম বা CMS-কে DDoS করার চেষ্টা করে। প্রস্তাবিত: 10। আপনার হার্ডওয়্যারের গতির উপর নির্ভর করে এই সংখ্যা বাড়াতে বা কমাতে পারেন। লক্ষ্য করুন, এই সংখ্যায় আর্কাইভের বিষয়বস্তু গণনা করা হয় না বা অন্তর্ভুক্ত করা হয় না।"
  web_theme: "ব্লক ইভেন্টের জন্য ব্যবহৃত থিম।"
  web_theme_mode: "ব্লক ইভেন্টের জন্য ব্যবহৃত থিমের মোড।"
- web_unsupported_media_type_header: "কালো তালিকাভুক্ত ফাইল টাইপের কারণে আপলোডগুলি অবরুদ্ধ করা হলে phpMusselকে 415 হেডার পাঠানো উচিত? সত্য হয়ে গেলে, এই সেটিংটি <code>forbid_on_block</code>টিকে ছাড়িয়ে যায়। False = না [ডিফল্ট]; True = হাঁ।"
+ web_unsupported_media_type_header: "কালো তালিকাভুক্ত ফাইল টাইপের কারণে আপলোডগুলি অবরুদ্ধ করা হলে phpMusselকে 415 হেডার পাঠানো উচিত? সত্য হয়ে গেলে, এই সেটিংটি <code>forbid_on_block</code>টিকে ছাড়িয়ে যায়। False = না [ডিফল্ট]; True = হ্যাঁ।"
  web_uploads_log: "সমস্ত অবরুদ্ধ আপলোড কোথায় লগ করা হবে তা নির্দিষ্ট করুন। একটি ফাইলের নাম দিন, অথবা নিষ্ক্রিয় করতে ফাঁকা রাখুন।"
 denied: "আপলোড অস্বীকার!"
 denied_reason: "আপনার আপলোড নীচে তালিকাভুক্ত কারণগুলির জন্য অবরুদ্ধ করা হয়েছে:"
