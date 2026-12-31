@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Korean language data (last modified: 2026.12.16).
+# This file: Korean language data (last modified: 2027.01.01).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -27,16 +27,16 @@
 PrivacyPolicy: "개인 정보 정책"
 config:
  web: "업로드 핸들러 설정."
- web_custom_footer: "모든 "업로드 거부" 페이지 맨 아래에 HTML로 삽입됩니다. 법적 고지, 연락처 링크, 비즈니스 정보, 등에 유용합니다."
- web_custom_header: "모든 "업로드 거부" 페이지의 맨 처음에 HTML로 삽입됩니다. 웹사이트 로고, 개인화된 헤더, 스크립트, 등에 유용합니다."
- web_forbid_on_block: "업로드 파일이 차단 된 메시지와 함께 phpMussel에서 403 헤더를 보내야하거나 일반 200 좋은지에 대해. False = 아니오 (200); True = 예 (403) [Default / 기본 설정]."
- web_ignore_upload_errors: "시스템에서 phpMussel의 기능에 수정이 필요한 경우가 아니면이 지시문은 일반적으로 사용할 수 없습니다. 비활성화하면 <code>$_FILES</code> array()요소를 감지했을 때, 그 요소가 나타내는 파일의 스캔이 시작됩니다, 요소가 비어 있거나없는 경우 phpMussel는 오류 메시지를 반환합니다. 이것은 본래 phpMussel가 있어야 할 모습입니다. 그러나 CMS에서는 $_FILES 하늘 요소는 일반적으로 발생하는 것이며, 정상적인 phpMussel의 행동이 정상적인 CMS의 거동을 저해 할 우려가 있습니다. 이러한 경우에는 본 옵션을 사용하여 phpMussel 빈 요소를 검사하고 오류 메시지를 반환을 피하고 요청한 페이지로 원활하게 진행할 수 있도록합니다. False = OFF (해제입니다); True = ON (온입니다)."
+ web_custom_footer: "모든 \"업로드 거부\" 페이지의 맨 아래에 HTML로 삽입됩니다. 법적 고지, 연락처 링크, 비즈니스 정보 등을 모든 페이지에 포함하려는 경우 유용할 수 있습니다."
+ web_custom_header: "모든 \"업로드 거부\" 페이지의 맨 처음에 HTML로 삽입됩니다. 웹사이트 로고, 개인화된 헤더, 스크립트 등을 모든 페이지에 포함하려는 경우 유용할 수 있습니다."
+ web_forbid_on_block: "phpMussel이 파일 업로드 차단 메시지와 함께 403 헤더를 보내야 합니까, 아니면 일반적인 200 OK를 사용해야 합니까? False = 아니오 (200); True = 예 (403) (Default / 기본 설정)."
+ web_ignore_upload_errors: "일반적으로 이 지시문은 특정 시스템에서 phpMussel이 올바르게 작동하기 위해 필요한 경우가 아니면 비활성화된 상태로 두어야 합니다. 비활성화된 상태에서 phpMussel이 <code>$_FILES</code> array()에 요소가 있는 것을 감지하면, 그 요소가 나타내는 파일의 스캔을 시작하려고 시도하며, 해당 요소가 비어 있으면 phpMussel은 오류 메시지를 반환합니다. 이는 phpMussel의 올바른 동작입니다. 그러나 일부 CMS에서는 <code>$_FILES</code>의 빈 요소가 해당 CMS의 정상적인 동작의 결과로 발생하거나, 오류가 없는데도 오류가 보고될 수 있으며, 이 경우 phpMussel의 정상 동작이 해당 CMS의 정상 동작을 방해합니다. 이러한 상황이 발생하는 경우 이 옵션을 활성화하면 phpMussel이 이러한 빈 요소에 대해 스캔을 시작하지 않고, 발견 시 무시하며, 관련 오류 메시지를 반환하지 않도록 지시하여 해당 페이지 요청을 계속 진행할 수 있습니다. False = OFF (비활성화); True = ON (활성화)."
  web_magnification: "글꼴 배율. Default (기본 설정) = 1."
- web_max_uploads: "한 번에 스캔 할 수있는 업로드 파일 수 제한으로이를 초과하면 스캔을 중단하고 사용자에게 그 사실을 알리고 논리적 공격으로부터 보호 역할을합니다. 시스템과 CMS가 DDoS 공격을 만나 phpMussel가 오버로드하여 PHP 프로세스에 지장을 초래하는 일이 없도록하기 위해서입니다. 권장 수는 10이지만, 하드웨어의 속도에 따라 더 이상 / 이하이 좋은 것도있을 것입니다. 이 숫자는 아카이브의 내용을 포함하지 않는 것을 기억하십시오."
+ web_max_uploads: "업로드를 스캔할 때 phpMussel이 스캔을 중단하고 사용자에게 한 번에 너무 많은 파일을 업로드하고 있다고 알리기 전까지 스캔할 수 있는 최대 파일 수입니다. 공격자가 phpMussel에 부하를 주어 PHP 프로세스가 멈출 정도로 느려지게 만들어 시스템이나 CMS에 DDoS 공격을 시도하는 이론적인 공격으로부터 보호합니다. 권장 값: 10. 하드웨어 속도에 따라 이 숫자를 높이거나 낮출 수 있습니다. 이 숫자는 아카이브의 내용을 계산하거나 포함하지 않는다는 점에 유의하십시오."
  web_theme: "블록 이벤트에 사용할 테마입니다."
  web_theme_mode: "블록 이벤트에 사용할 테마의 모드입니다."
- web_unsupported_media_type_header: "블랙리스트 파일 형식으로 인해 업로드가 차단되면 phpMussel이 415 헤더를 보내야 합니까? True이면이 설정이 <code>forbid_on_block</code>를 대체합니다. False = 아니오 [Default / 기본 설정]; True = 예."
- web_uploads_log: "차단된 모든 업로드를 기록해야 하는 위치. 파일 이름을 지정하거나, 비활성화하려면 비워 두세요."
+ web_unsupported_media_type_header: "블랙리스트에 등록된 파일 유형으로 인해 업로드가 차단될 때 phpMussel이 415 헤더를 보내야 합니까? true인 경우 이 설정이 <code>forbid_on_block</code>보다 우선합니다. False = 아니오 (Default / 기본 설정); True = 예."
+ web_uploads_log: "차단된 모든 업로드를 기록할 위치. 파일 이름을 지정하거나, 비활성화하려면 비워 두십시오."
 denied: "업로드 거부!"
 denied_reason: "다음과 같은 이유로 업로드가 거부되었습니다:"
 notifications_message: |
