@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Spanish language data (last modified: 2026.12.16).
+# This file: Spanish language data (last modified: 2027.01.01).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -27,30 +27,30 @@
 PrivacyPolicy: "Política de privacidad"
 config:
  web: "Configuración para el controlador de subidas."
- web_custom_footer: "Insertado como HTML al final de todas las páginas "subida denegada". Esto puede ser útil si desea incluir en todas ellas un aviso legal, un enlace de contacto, información comercial o similares."
- web_custom_header: "Insertado como HTML al principio de todas las páginas "subida denegada". Esto puede ser útil si desea incluir en todas ellas un logotipo del sitio web, un encabezado personalizado, scripts o similares."
- web_forbid_on_block: "¿Debería phpMussel enviar 403 header con la bloqueados archivos subidos mensaje, o quedarse con los usual 200 OK? False = No (200); True = Sí (403) [Predefinido]."
- web_ignore_upload_errors: "Esta directiva, en general, debe ser desactivado, a menos que se requiere para la correcta funcionalidad de phpMussel en su específico sistema. Normalmente, cuando está desactivado, cuando phpMussel detecta la presencia de elementos en la <code>$_FILES</code> array(), intentará iniciar un escaneo de los archivos que esos elementos representan, y, si esos elementos están blanco o vacío, phpMussel devolverá un mensaje de error. Este es el comportamiento natural para phpMussel. Pero, para algunos CMS, vacíos elementos en <code>$_FILES</code> puede ocurrir como resultado del comportamiento natural de los CMS, o errores pueden ser reportados cuando no existe ninguna, en cuyo caso, el comportamiento natural para phpMussel será interfiriendo con el comportamiento natural de los CMS. Si tal situación ocurre para usted, activando esta opción instruirá phpMussel no intentar iniciar un escaneo para tales vacíos elementos, ignorarlos cuando encontrado y no devuelva cualquier relacionado mensaje de error, así permitiendo la continuación de la página cargando. False = DESACTIVADO; True = ACTIVADO."
+ web_custom_footer: "Se inserta como HTML al final de todas las páginas de «subida denegada». Esto puede ser útil si desea incluir en todas ellas un aviso legal, un enlace de contacto, información comercial o similares."
+ web_custom_header: "Se inserta como HTML al principio de todas las páginas de «subida denegada». Esto puede ser útil si desea incluir en todas ellas un logotipo del sitio web, un encabezado personalizado, scripts o similares."
+ web_forbid_on_block: "¿Debe phpMussel enviar cabeceras 403 con el mensaje de subida de archivo bloqueada, o utilizar el habitual 200 OK? False = No (200); True = Sí (403) [Predefinido]."
+ web_ignore_upload_errors: "Esta directiva generalmente debe estar desactivada, a menos que sea necesaria para el correcto funcionamiento de phpMussel en su sistema específico. Normalmente, cuando está desactivada, cuando phpMussel detecta la presencia de elementos en el array <code>$_FILES</code>, intentará iniciar un escaneo de los archivos que representan esos elementos y, si esos elementos están en blanco o vacíos, phpMussel devolverá un mensaje de error. Este es el comportamiento correcto para phpMussel. Sin embargo, para algunos CMS, los elementos vacíos en <code>$_FILES</code> pueden ocurrir como resultado del comportamiento natural de esos CMS, o se pueden informar errores cuando no hay ninguno; en cuyo caso, el comportamiento normal de phpMussel interferirá con el comportamiento normal de esos CMS. Si tal situación ocurre en su caso, activar esta opción indicará a phpMussel que no intente iniciar escaneos para tales elementos vacíos, que los ignore cuando los encuentre y que no devuelva ningún mensaje de error relacionado, permitiendo así la continuación de la carga de la página. False = DESACTIVADO; True = ACTIVADO."
  web_magnification: "Ampliación de fuente. Predefinido = 1."
- web_max_uploads: "Máximo permitido número de archivos para escanear durante archivo subido escaneo antes de abortando la escaneo e informando al usuario están subir demasiado simultáneamente! Proporciona protección contra un teórico ataque por lo cual un atacante intenta DDoS su sistema o CMS por sobrecargando phpMussel para ralentizar el proceso de PHP a niveles inoperables. Recomendado: 10. Es posible que desee aumentar o reducir este número dependiendo de la velocidad de su hardware. Notar que este número no tiene en cuenta o incluir el contenidos de compactados archivos."
- web_theme: "El tema a utilizar para los eventos de bloque."
- web_theme_mode: "El modo para el tema a utilizar para los eventos de bloque."
- web_unsupported_media_type_header: "¿Debería phpMussel enviar 415 header cuando las cargas están bloqueadas debido a tipos de archivos en la lista negra? Cuando es true, esta configuración reemplaza a <code>forbid_on_block</code>. False = No [Predefinido]; True = Sí."
- web_uploads_log: "Donde se deben registrar todas las subidas bloqueadas. Especifique un archivo nombre, o dejar en blanco para desactivar."
+ web_max_uploads: "Número máximo permitido de archivos que phpMussel puede escanear al escanear subidas antes de abortar el escaneo e informar al usuario de que está subiendo demasiados a la vez. Proporciona protección contra un ataque teórico mediante el cual un atacante intenta un DDoS a su sistema o CMS sobrecargando phpMussel para que el proceso de PHP se ralentice hasta detenerse. Recomendado: 10. Es posible que desee aumentar o reducir este número según la velocidad de su hardware. Tenga en cuenta que este número no considera ni incluye el contenido de los archivos de almacenamiento."
+ web_theme: "El tema a utilizar para los eventos de bloqueo."
+ web_theme_mode: "El modo para el tema a utilizar para los eventos de bloqueo."
+ web_unsupported_media_type_header: "¿Debe phpMussel enviar cabeceras 415 cuando las subidas se bloquean debido a tipos de archivo en la lista negra? Cuando es true, esta configuración reemplaza a <code>forbid_on_block</code>. False = No [Predefinido]; True = Sí."
+ web_uploads_log: "Dónde deben registrarse todas las subidas bloqueadas. Especifique un nombre de archivo, o déjelo en blanco para desactivarlo."
 denied: "¡Subida denegada!"
-denied_reason: "La subida de archivo fue bloqueada por las razones que se indican a continuación:"
+denied_reason: "Su subida fue bloqueada por los motivos que se indican a continuación:"
 notifications_message: |
  <center><p><strong>Hola.</strong></p>
- <p><strong>Este correo electrónico es para notificarle que se bloquearon las siguientes subidas de archivos:</strong></p><p>%s</p>
- <p><strong>Por qué esto pasó:</strong></p><p>%s</p>
- <p><strong>Cuando esto pasó:</strong></p><p>%s</p></center>
+ <p><strong>Este correo electrónico le notifica que se bloquearon las siguientes subidas de archivos:</strong></p><p>%s</p>
+ <p><strong>Por qué ocurrió esto:</strong></p><p>%s</p>
+ <p><strong>Cuándo ocurrió esto:</strong></p><p>%s</p></center>
 notifications_subject: "Notificación de subida bloqueada"
-scan_unauthorised_upload: "No autorizado archivos manipulación detectado!"
-scan_unauthorised_upload_or_misconfig: "¡No autorizado archivos manipulación o malo configuración detectado!"
-upload_error_1: "Fichero tamaño excede la directiva upload_max_filesize."
-upload_error_2: "Fichero tamaño excede la forma especificada fichero tamaño límite."
-upload_error_34: "¡Subir fracaso! Contacto el hostmaster para ayuda!"
-upload_error_6: "¡Subir directorio desaparecido! Contacto el hostmaster para ayuda!"
-upload_error_7: "¡Error en el disco contra escritura! Contacto el hostmaster para ayuda!"
-upload_error_8: "¡PHP mala configuración detectado! Contacto el hostmaster para ayuda!"
-upload_limit_exceeded: "Subir límite excedido"
+scan_unauthorised_upload: "¡Manipulación no autorizada de subidas de archivos detectada!"
+scan_unauthorised_upload_or_misconfig: "¡Manipulación no autorizada de subidas de archivos o configuración incorrecta detectada!"
+upload_error_1: "El tamaño del archivo supera la directiva upload_max_filesize."
+upload_error_2: "El tamaño del archivo supera el límite de tamaño de archivo especificado por el formulario."
+upload_error_34: "¡Fallo en la subida! ¡Póngase en contacto con el administrador del servidor para obtener ayuda!"
+upload_error_6: "¡Falta el directorio de subidas! ¡Póngase en contacto con el administrador del servidor para obtener ayuda!"
+upload_error_7: "¡Error de escritura en el disco! ¡Póngase en contacto con el administrador del servidor para obtener ayuda!"
+upload_error_8: "¡Configuración incorrecta de PHP detectada! ¡Póngase en contacto con el administrador del servidor para obtener ayuda!"
+upload_limit_exceeded: "Límite de subidas superado"
