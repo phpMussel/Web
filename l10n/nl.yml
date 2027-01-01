@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Dutch language data (last modified: 2026.12.16).
+# This file: Dutch language data (last modified: 2027.01.01).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -27,30 +27,30 @@
 PrivacyPolicy: "Privacybeleid"
 config:
  web: "Configuratie voor de uploadhandler."
- web_custom_footer: "Ingevoegd als HTML onderaan alle "upload geweigerd" pagina's. Dit kan handig zijn als u op al dergelijke pagina's een juridische kennisgeving, een contactlink, bedrijfsinformatie, of iets dergelijks wilt opnemen."
- web_custom_header: "Ingevoegd als HTML aan het begin van alle "upload geweigerd" pagina's. Dit kan handig zijn als u op al dergelijke pagina's een websitelogo, gepersonaliseerde koptekst, scripts, of iets dergelijks wilt opnemen."
- web_forbid_on_block: "Moet phpMussel reageren met 403 headers met het bestanden upload geblokkeerd bericht, of blijven met de gebruikelijke 200 OK? False = Nee (200); True = Ja (403) [Standaard]."
- web_ignore_upload_errors: "Dit richtlijn moet in het algemeen worden uitgeschakeld tenzij het is vereist voor de juiste functionaliteit van phpMussel op uw specifieke systeem. Normaal, wanneer uitgeschakeld, wanneer phpMussel detecteert de aanwezigheid van elementen van de <code>$_FILES</code> array(), het zal proberen initiëren een scan van het bestanden deze elementen vertegenwoordigen, en, als deze elementen zijn leeg, phpMussel zal terugkeren een foutmelding. Dit is het juiste gedrag voor phpMussel. Dat gezegd hebbende, voor sommige CMS, lege elementen in <code>$_FILES</code> kan optreden als gevolg van het natuurlijke gedrag van deze CMS, of fouten zouden zijn gerapporteerd wanneer er geen, in welk geval, het normale gedrag voor phpMussel zullen bemoeien met het normale gedrag van deze CMS. Als dergelijke een situatie optreedt voor u, inschakelen dit optie zal instrueren phpMussel niet te proberen te initiëren scannen voor dergelijke lege elementen, negeer hem wanneer gevonden en niet terugkeren gerelateerde foutmeldingen, dus toelaten de voortzetting van de paginaverzoek. False = UITGESCHAKELD; True = INGESCHAKELD."
+ web_custom_footer: "Ingevoegd als HTML onderaan alle pagina's met \"upload geweigerd\". Dit kan handig zijn als u op al zulke pagina's een juridische kennisgeving, een contactlink, bedrijfsinformatie of iets dergelijks wilt opnemen."
+ web_custom_header: "Ingevoegd als HTML aan het begin van alle pagina's met \"upload geweigerd\". Dit kan handig zijn als u op al zulke pagina's een websitelogo, aangepaste koptekst, scripts of iets dergelijks wilt opnemen."
+ web_forbid_on_block: "Moet phpMussel 403-headers sturen met het bericht dat de bestandsupload is geblokkeerd, of de gebruikelijke 200 OK gebruiken? False = Nee (200); True = Ja (403) [standaard]."
+ web_ignore_upload_errors: "Deze richtlijn moet over het algemeen worden uitgeschakeld, tenzij deze nodig is voor de juiste werking van phpMussel op uw specifieke systeem. Normaal gesproken, wanneer de richtlijn is uitgeschakeld en phpMussel de aanwezigheid van elementen in de <code>$_FILES</code>-array detecteert, probeert phpMussel een scan te starten van de bestanden die die elementen vertegenwoordigen. Als die elementen leeg zijn, retourneert phpMussel een foutmelding. Dit is het juiste gedrag voor phpMussel. Voor sommige CMS kunnen lege elementen in <code>$_FILES</code> echter voorkomen als gevolg van het normale gedrag van die CMS, of kunnen er fouten worden gemeld terwijl die er niet zijn. In dat geval interfereert het normale gedrag van phpMussel met het normale gedrag van die CMS. Als u met zo'n situatie te maken hebt, schakelt u deze optie in om phpMussel te instrueren geen scans voor zulke lege elementen te starten, ze te negeren wanneer ze worden gevonden en geen gerelateerde foutmeldingen te retourneren, zodat het paginaverzoek kan doorgaan. False = UITGESCHAKELD; True = INGESCHAKELD."
  web_magnification: "Vergroting van de lettergrootte. Standaard = 1."
- web_max_uploads: "Maximaal toegestane aantal bestanden te scannen tijdens bestandsupload scan voordat aborteren de scan en informeren de gebruiker ze zijn uploaden van te veel in een keer! Biedt bescherming tegen een theoretische aanval waardoor een aanvaller probeert te DDoS uw systeem of CMS door overbelasting phpMussel te vertragen het PHP proces tot stilstand. Aanbevolen: 10. U zou kunnen wil te verhogen of verlagen dit nummer afhankelijk van de snelheid van uw hardware. Noteren dat dit aantal niet verklaren voor of opnemen de inhoud van de archieven."
- web_theme: "Het thema dat gebruikt moet worden voor blokgebeurtenissen."
- web_theme_mode: "De modus voor het thema dat gebruikt moet worden voor blokgebeurtenissen."
- web_unsupported_media_type_header: "Moet phpMussel 415 headers verzenden wanneer uploads worden geblokkeerd vanwege bestandstypes op de zwarte lijst? Indien true, deze vervangt instelling <code>forbid_on_block</code>. False = Nee [Standaard]; True = Ja."
- web_uploads_log: "Waar alle geblokkeerde uploads moeten worden geregistreerd. Geef een bestandsnaam of laat leeg om te uitschakelen."
+ web_max_uploads: "Het maximaal toegestane aantal bestanden dat phpMussel mag scannen tijdens het scannen van uploads, voordat de scan wordt afgebroken en de gebruiker wordt geïnformeerd dat hij te veel tegelijk uploadt. Biedt bescherming tegen een theoretische aanval waarbij een aanvaller uw systeem of CMS probeert te DDoS'en door phpMussel te overbelasten zodat het PHP-proces vastloopt. Aanbevolen: 10. U kunt dit aantal verhogen of verlagen, afhankelijk van de snelheid van uw hardware. Let op: dit aantal houdt geen rekening met de inhoud van archieven en omvat die niet."
+ web_theme: "Het thema dat voor blokkeergebeurtenissen moet worden gebruikt."
+ web_theme_mode: "De modus voor het thema dat voor blokkeergebeurtenissen moet worden gebruikt."
+ web_unsupported_media_type_header: "Moet phpMussel 415-headers sturen wanneer uploads worden geblokkeerd vanwege bestandstypen op de zwarte lijst? Als dit true is, vervangt deze instelling <code>forbid_on_block</code>. False = Nee [standaard]; True = Ja."
+ web_uploads_log: "Waar alle geblokkeerde uploads moeten worden vastgelegd. Geef een bestandsnaam op of laat het leeg om dit uit te schakelen."
 denied: "Upload geweigerd!"
-denied_reason: "De upload poging werd geblokkeerd voor de hieronder vermelde redenen:"
+denied_reason: "Uw upload is geblokkeerd om de hieronder vermelde redenen:"
 notifications_message: |
  <center><p><strong>Hallo.</strong></p>
- <p><strong>Deze e-mail is om u te laten weten dat de volgende bestandsuploads zijn geblokkeerd:</strong></p><p>%s</p>
- <p><strong>Waarom dit gebeurde:</strong></p><p>%s</p>
- <p><strong>Wanneer dit gebeurde:</strong></p><p>%s</p></center>
+ <p><strong>Deze e-mail laat u weten dat de volgende bestandsuploads zijn geblokkeerd:</strong></p><p>%s</p>
+ <p><strong>Waarom dit is gebeurd:</strong></p><p>%s</p>
+ <p><strong>Wanneer dit is gebeurd:</strong></p><p>%s</p></center>
 notifications_subject: "Melding over geblokkeerde upload"
-scan_unauthorised_upload: "Ongeautoriseerde bestand uploaden manipulatie gedetecteerd!"
-scan_unauthorised_upload_or_misconfig: "Ongeautoriseerde bestand uploaden manipulatie of misconfiguratie gedetecteerd!"
-upload_error_1: "Bestandsgrootte overschrijdt de upload_max_filesize richtlijn."
-upload_error_2: "Bestandsgrootte overschrijdt de vorm gespecificeerde bestandsgrootte limiet."
-upload_error_34: "Upload mislukking! Contact op met de hostmaster voor hulp!"
-upload_error_6: "Uploadmap ontbreekt! Contact op met de hostmaster voor hulp!"
-upload_error_7: "Schrijffout op schijf! Contact op met de hostmaster voor hulp!"
-upload_error_8: "PHP misconfiguratie gedetecteerd! Contact op met de hostmaster voor hulp!"
+scan_unauthorised_upload: "Ongeautoriseerde manipulatie van bestandsupload gedetecteerd!"
+scan_unauthorised_upload_or_misconfig: "Ongeautoriseerde manipulatie van bestandsupload of onjuiste configuratie gedetecteerd!"
+upload_error_1: "Bestandsgrootte overschrijdt de upload_max_filesize-richtlijn."
+upload_error_2: "Bestandsgrootte overschrijdt de door het formulier opgegeven bestandsgroottelimiet."
+upload_error_34: "Upload mislukt! Neem contact op met de hostmaster voor hulp!"
+upload_error_6: "Uploadmap ontbreekt! Neem contact op met de hostmaster voor hulp!"
+upload_error_7: "Fout bij schrijven naar schijf! Neem contact op met de hostmaster voor hulp!"
+upload_error_8: "PHP-misconfiguratie gedetecteerd! Neem contact op met de hostmaster voor hulp!"
 upload_limit_exceeded: "Uploadlimiet overschreden"
