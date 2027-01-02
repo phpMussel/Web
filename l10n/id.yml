@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Indonesian language data (last modified: 2026.12.22).
+# This file: Indonesian language data (last modified: 2027.01.02).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -26,17 +26,17 @@
 
 PrivacyPolicy: "Kebijakan Privasi"
 config:
- web: "Konfigurasi untuk penangan upload."
- web_custom_footer: "Disisipkan sebagai HTML di akhir semua halaman "upload ditolak". Ini dapat berguna jika Anda ingin menyertakan pemberitahuan hukum, tautan kontak, informasi bisnis, atau sejenisnya di semua halaman tersebut."
- web_custom_header: "Disisipkan sebagai HTML di awal semua halaman "upload ditolak". Ini dapat berguna jika Anda ingin menyertakan logo situs web, header yang dipersonalisasi, skrip, atau sejenisnya di semua halaman tersebut."
- web_forbid_on_block: "Seharusnya phpMussel mengirimkan 403 headers dengan pesan upload file yang terblok, atau cocok dengan 200 OK? False = Tidak (200); True = Ya (403) [Default]."
- web_ignore_upload_errors: "Direktif ini umumnya harus DINONAKTIFKAN kecuali diharuskan untuk fungsi yang benar dari phpMussel pada sistem tertentu. Biasanya, ketika DINONAKTIFKAN, ketika phpMussel mendeteksi adanya elemen dalam <code>$_FILES</code> array(), itu akan mencoba untuk memulai scan file yang mewakili elemen, dan, jika elemen tersebut adalah kosong, phpMussel akan mengembalikan pesan kesalahan. Ini adalah perilaku yang tepat untuk phpMussel. Namun, untuk beberapa CMS, elemen kosong di <code>$_FILES</code> dapat terjadi sebagai akibat dari perilaku alami jadi CMS tersebut, atau kesalahan dapat dilaporkan bila tidak ada, dan dalam kasus seperti itu, perilaku normal untuk phpMussel akan mengganggu untuk perilaku normal itu CMS. Jika situasi seperti itu terjadi untuk Anda, MENGAKTIFKAN direktif ini akan menginstruksikan phpMussel untuk tidak mencoba untuk memulai scan untuk elemen kosong, mengabaikan saat ditemui dan untuk tidak kembali terkait pesan kesalahan, sehingga memungkinkan kelanjutan dari halaman permintaan. False = DINONAKTIFKAN; True = DIAKTIFKAN."
+ web: "Konfigurasi untuk penangan unggahan."
+ web_custom_footer: "Disisipkan sebagai HTML di bagian paling bawah semua halaman \"upload ditolak\". Ini dapat berguna jika Anda ingin menyertakan pemberitahuan hukum, tautan kontak, informasi bisnis, atau hal serupa di semua halaman tersebut."
+ web_custom_header: "Disisipkan sebagai HTML di bagian paling awal semua halaman \"upload ditolak\". Ini dapat berguna jika Anda ingin menyertakan logo situs web, header yang disesuaikan, skrip, atau hal serupa di semua halaman tersebut."
+ web_forbid_on_block: "Haruskah phpMussel mengirimkan header 403 dengan pesan unggahan file yang diblokir, atau menggunakan 200 OK seperti biasa? False = Tidak (200); True = Ya (403) [Default]."
+ web_ignore_upload_errors: "Direktif ini umumnya sebaiknya dinonaktifkan kecuali diperlukan agar phpMussel berfungsi dengan benar pada sistem khusus Anda. Biasanya, saat dinonaktifkan, ketika phpMussel mendeteksi adanya elemen dalam array <code>$_FILES</code>, phpMussel akan mencoba memulai pemindaian file yang diwakili elemen tersebut, dan jika elemen tersebut kosong, phpMussel akan mengembalikan pesan kesalahan. Ini adalah perilaku yang tepat untuk phpMussel. Namun, pada beberapa CMS, elemen kosong dalam <code>$_FILES</code> dapat muncul akibat perilaku alami CMS tersebut, atau kesalahan dapat dilaporkan padahal tidak ada, dan dalam kasus seperti itu, perilaku normal phpMussel akan mengganggu perilaku normal CMS tersebut. Jika situasi seperti itu terjadi pada Anda, mengaktifkan opsi ini akan menginstruksikan phpMussel untuk tidak mencoba memulai pemindaian untuk elemen kosong tersebut, mengabaikannya saat ditemukan, dan tidak mengembalikan pesan kesalahan terkait, sehingga permintaan halaman dapat dilanjutkan. False = NONAKTIF; True = AKTIF."
  web_magnification: "Perbesaran font. Default = 1."
- web_max_uploads: "Maksimum jumla file-file yang diizinkan untuk dipindai selama pemindaian upload file sebelum menghentikan pemindaian dan menginformasikan pengguna bahwa mereka mengupload terlalu banyak! Menyediakan perlindungan pada serangan teoritis di mana penyerang mencoba DDoS pada sistem atau CMS Anda melalui membebani phpMussel supaya berjalan lambat. Proses PHP ke penghentian keras. Recommendasi: 10. Anda dapat menaikkan atau menurunkan angka ini bergantung dari kecepatan hardware Anda. Catat itu nomor ini tidak mengakuntabilitas atau mengikutkan konten dari file terkompres."
- web_theme: "Tema yang akan digunakan untuk acara blokir."
- web_theme_mode: "Mode untuk tema yang akan digunakan untuk acara blokir."
- web_unsupported_media_type_header: "Seharusnya phpMussel mengirimkan 415 headers saat upload diblokir karena jenis filenya ada di daftar hitam? Jika true, pengaturan ini menggantikan <code>forbid_on_block</code>. False = Tidak [Default]; True = Ya."
- web_uploads_log: "Di mana semua upload yang diblokir harus dicatat. Spesifikan nama atau biarkan kosong untuk menonaktifkan."
+ web_max_uploads: "Jumlah maksimum file yang diizinkan untuk dipindai phpMussel saat memindai unggahan sebelum membatalkan pemindaian dan memberi tahu pengguna bahwa mereka mengunggah terlalu banyak sekaligus. Memberikan perlindungan terhadap serangan teoretis di mana penyerang mencoba melakukan DDoS pada sistem atau CMS Anda dengan membebani phpMussel sehingga proses PHP melambat hingga berhenti. Direkomendasikan: 10. Anda mungkin ingin menaikkan atau menurunkan angka ini tergantung pada kecepatan perangkat keras Anda. Perhatikan bahwa angka ini tidak menghitung maupun menyertakan isi arsip."
+ web_theme: "Tema yang akan digunakan untuk peristiwa pemblokiran."
+ web_theme_mode: "Mode untuk tema yang akan digunakan untuk peristiwa pemblokiran."
+ web_unsupported_media_type_header: "Haruskah phpMussel mengirimkan header 415 saat unggahan diblokir karena jenis file ada dalam daftar hitam? Jika true, pengaturan ini menggantikan <code>forbid_on_block</code>. False = Tidak [Default]; True = Ya."
+ web_uploads_log: "Tempat semua unggahan yang diblokir harus dicatat. Tentukan nama file, atau biarkan kosong untuk menonaktifkan."
 denied: "Upload ditolak!"
 denied_reason: "Upload Anda diblokir karena alasan yang tercantum di bawah:"
 notifications_message: |
